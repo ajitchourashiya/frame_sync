@@ -1,4 +1,5 @@
 import 'dart:typed_data';
+
 /// Metadata for one CameraX analysis frame.
 ///
 /// [analysisToPreview] is a row-major 3x3 homogeneous transform represented
@@ -55,10 +56,12 @@ class FrameSyncFrame {
     if (points.any((p) => p == null)) return null;
     final xs = points.map((p) => p![0]);
     final ys = points.map((p) => p![1]);
-    return [xs.reduce((a, b) => a < b ? a : b),
+    return [
+      xs.reduce((a, b) => a < b ? a : b),
       ys.reduce((a, b) => a < b ? a : b),
       xs.reduce((a, b) => a > b ? a : b),
-      ys.reduce((a, b) => a > b ? a : b)];
+      ys.reduce((a, b) => a > b ? a : b)
+    ];
   }
 
   factory FrameSyncFrame.fromMap(Map<dynamic, dynamic> map) {
@@ -67,8 +70,12 @@ class FrameSyncFrame {
       height: (map['height'] as num?)?.toInt() ?? 0,
       rotationDegrees: (map['rotationDegrees'] as num?)?.toInt() ?? 0,
       timestamp: (map['timestamp'] as num?)?.toInt() ?? 0,
-      cropRect: (map['cropRect'] as List? ?? const []).map((e) => (e as num).toInt()).toList(),
-      analysisToPreview: (map['analysisToPreview'] as List? ?? const []).map((e) => (e as num).toDouble()).toList(),
+      cropRect: (map['cropRect'] as List? ?? const [])
+          .map((e) => (e as num).toInt())
+          .toList(),
+      analysisToPreview: (map['analysisToPreview'] as List? ?? const [])
+          .map((e) => (e as num).toDouble())
+          .toList(),
       imageBytes: map['imageBytes'] as Uint8List?,
     );
   }
