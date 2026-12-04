@@ -13,6 +13,30 @@ Android-first Flutter plugin for obtaining CameraX preview-to-analysis coordinat
 
 Because this plugin owns the CameraX session, it does not attach to a camera session created by the separate `camera` plugin.
 
+## Visual Overview
+
+The following illustrations provide a visual introduction to the plugin's camera workflow and possible integration concepts.
+
+![frame_sync overview](assets/frame_sync_overview.png)
+
+## Features at a glance
+
+![frame_sync features](assets/frame_sync_features.gif)
+
+![frame_sync feature banner](assets/frame_sync_banner.png)
+
+## Demo animations
+
+These animations are illustrative demonstrations of camera preview, face-box tracking and zoom concepts. They are not recordings of a real device session and face detection is not built into `frame_sync`; applications can integrate their own vision or ML solution and use the plugin's coordinate transforms to position overlays.
+
+### Camera preview and zoom concept
+
+![frame_sync camera demo](assets/frame_sync_camera_demo.gif)
+
+### Face tracking and overlay alignment concept
+
+![frame_sync face tracking demo](assets/frame_sync_face_tracking.gif)
+
 ## Install locally
 
 Add to your app's `pubspec.yaml`:
