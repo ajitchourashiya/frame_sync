@@ -33,9 +33,9 @@ These animations are illustrative demonstrations of camera preview, face-box tra
 
 ![frame_sync camera demo](assets/frame_sync_camera_demo.gif)
 
-### Face tracking and overlay alignment concept
+<!-- ### Face tracking and overlay alignment concept
 
-![frame_sync face tracking demo](assets/frame_sync_face_tracking.gif)
+![frame_sync face tracking demo](assets/frame_sync_face_tracking.gif) -->
 
 ## Install locally
 
